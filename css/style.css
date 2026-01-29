@@ -1,0 +1,298 @@
+/* ----------------- إعدادات عامة ----------------- */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background-color: #fff;
+  color: #333;
+  direction: rtl;
+}
+
+/* ----------------- شريط التنقل ----------------- */
+nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 8%;
+}
+
+.logo img{
+  width: 120px;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+}
+
+nav ul li{
+  margin: 0 15px;
+}
+
+nav ul li a{
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav ul li a:hover{
+  color: #f54748;
+}
+
+/* ----------------- القسم الرئيسي ----------------- */
+.main{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 8%;
+}
+
+.men-text h1{
+  font-size: 45px;
+}
+
+.men-text span{
+  color: #f54748;
+}
+
+.main_imge img{
+  width: 400px;
+}
+
+section p{
+  padding: 0 8%;
+  line-height: 1.8;
+  margin-top: 10px;
+}
+
+.main_btn{
+  margin: 20px 8%;
+}
+
+.main_btn a{
+  background-color: #f54748;
+  color: #fff;
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* ----------------- من نحن ----------------- */
+.about{
+  padding: 60px 8%;
+  background-color: #f9f9f9;
+}
+
+.about_main{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.about_main img{
+  width: 350px;
+}
+
+.about_text h1 span{
+  color: #f54748;
+}
+
+.about_btn{
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #f54748;
+  color: white;
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* ----------------- قائمة الطعام ----------------- */
+.menu{
+  padding: 60px 8%;
+}
+
+.menu h1 span{
+  color: #f54748;
+}
+
+.menu_box{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.menu_card{
+  border: 1px solid #eee;
+  border-radius: 10px;
+  text-align: center;
+  padding-bottom: 15px;
+}
+
+.menu_image img{
+  width: 100%;
+  height: 200px;
+  border-radius: 10px 10px 0 0;
+}
+
+.menu_info{
+  padding: 15px;
+}
+
+.menue_btn{
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #f54748;
+  color: white;
+  padding: 8px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* ----------------- المعرض ----------------- */
+.gallary{
+  padding: 60px 8%;
+  background-color: #f9f9f9;
+}
+
+.gallary h1 span{
+  color: #f54748;
+}
+
+.gallary_image_box{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.gallary_image img{
+  width: 100%;
+  height: 200px;
+}
+
+.gallary_btn{
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #f54748;
+  color: white;
+  padding: 8px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* ----------------- التواصل ----------------- */
+.Contact{
+  padding: 60px 8%;
+}
+
+.Contact h1 span{
+  color: #f54748;
+}
+
+.Contact_main form{
+  max-width: 500px;
+}
+
+.input{
+  margin-bottom: 15px;
+}
+
+.input input{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.input_btn{
+  background-color: #f54748;
+  color: white;
+  padding: 10px;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* ----------------- التذييل ----------------- */
+footer{
+  background: #222;
+  color: white;
+  padding: 40px 8%;
+}
+
+.footer_main{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+.footer_tag h2{
+  margin-bottom: 10px;
+}
+
+footer .end{
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ----------------- Responsive ----------------- */
+
+/* Laptop */
+@media (max-width: 1200px){
+  .menu_box,
+  .gallary_image_box{
+    grid-template-columns: repeat(3,1fr);
+  }
+
+  .main{
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* iPad */
+@media (max-width: 768px){
+  nav ul{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .menu_box,
+  .gallary_image_box{
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .about_main{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer_main{
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px){
+  .menu_box,
+  .gallary_image_box{
+    grid-template-columns: 1fr;
+  }
+
+  .men-text h1{
+    font-size: 28px;
+  }
+.main_imge img{
+    width: 250px;
+  }
+
+  .footer_main{
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
